@@ -53,7 +53,7 @@ data_pipeline_project/
 │ ├── preprocess.py
 │
 ├── models/
-├── Titanic_Data_Pipeline.ipynb
+├── Data_Pipeline_Analysis.ipynb
 ├── requirements.txt
 
 ---
